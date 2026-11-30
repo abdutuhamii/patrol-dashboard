@@ -1,7 +1,7 @@
 // ========================================================
 // MICROSOFT 365 POWER AUTOMATE FLOW ENDPOINTS
 // ========================================================
-const MS_POST_URL = "https://default7725528852984ea581aaa13e604c30.ac.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/17/workflows/6378a04da38d4ceca40b396ec77642c4/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=PYXEHEyx3q-D81KB7tbaazfXYrgwlbdEx3nbM2Pk5eU";
+const MS_POST_URL = "https://default2bd16c9b7e2142749c067919f7647b.bb.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/31/workflows/efcfd7c36e164dc9bedaf7ec3c1bceee/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=0L4SMseMCMo0S-YJc_AOcwV_ZN2DnKhEqjILgXynS9A";
 const MS_GET_URL  = "https://default2bd16c9b7e2142749c067919f7647b.bb.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/29/workflows/85fee91f1bba44c5bf12f5469a65b6a0/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=YhdMDq0uYGOtz4RZbS5t5egiBN_Mccv24aiv06itS8I";
 
 let CHECKPOINTS = {};
